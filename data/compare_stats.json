@@ -52,9 +52,10 @@
   "2026-11-15",
   "2026-11-16",
   "2026-11-19",
-  "2026-11-23"
+  "2026-11-23",
+  "2026-11-27"
  ],
- "latest": "2026-11-23",
+ "latest": "2026-11-27",
  "countries": [
   "TW",
   "US",
@@ -82,112 +83,112 @@
  ],
  "share_all": {
   "TW": {
-   "政治": 50.6,
+   "政治": 50.9,
    "科技AI": 1.7,
    "經濟財經": 0.6,
-   "國際地緣": 5.8,
-   "社會": 4.7,
-   "生活健康": 8.9,
+   "國際地緣": 5.7,
+   "社會": 4.6,
+   "生活健康": 8.7,
    "娛樂": 0.0,
    "體育": 0.4,
    "其他": 27.4
   },
   "US": {
-   "政治": 49.1,
-   "科技AI": 25.3,
+   "政治": 48.9,
+   "科技AI": 25.4,
    "經濟財經": 0.6,
    "國際地緣": 2.8,
-   "社會": 9.1,
-   "生活健康": 2.1,
+   "社會": 8.9,
+   "生活健康": 2.2,
    "娛樂": 0.2,
    "體育": 0.6,
-   "其他": 10.4
+   "其他": 10.6
   },
   "JP": {
    "政治": 21.5,
    "科技AI": 0.6,
-   "經濟財經": 4.5,
-   "國際地緣": 8.7,
-   "社會": 16.2,
-   "生活健康": 17.0,
+   "經濟財經": 4.4,
+   "國際地緣": 8.9,
+   "社會": 16.3,
+   "生活健康": 16.9,
    "娛樂": 0.0,
    "體育": 0.2,
    "其他": 31.3
   },
   "KR": {
-   "政治": 33.2,
-   "科技AI": 1.1,
-   "經濟財經": 4.7,
-   "國際地緣": 5.5,
-   "社會": 7.5,
-   "生活健康": 3.6,
+   "政治": 33.0,
+   "科技AI": 1.3,
+   "經濟財經": 4.8,
+   "國際地緣": 5.4,
+   "社會": 7.4,
+   "生活健康": 3.7,
    "娛樂": 0.2,
    "體育": 0.4,
-   "其他": 43.8
+   "其他": 43.9
   },
   "UK": {
-   "政治": 15.5,
-   "科技AI": 41.7,
+   "政治": 15.2,
+   "科技AI": 41.9,
    "經濟財經": 1.3,
    "國際地緣": 3.0,
-   "社會": 14.7,
+   "社會": 14.6,
    "生活健康": 1.3,
-   "娛樂": 0.8,
+   "娛樂": 0.7,
    "體育": 0.0,
-   "其他": 21.7
+   "其他": 22.0
   }
  },
  "deviation": {
   "US": {
-   "政治": -1.5,
-   "科技AI": 23.6,
+   "政治": -2.0,
+   "科技AI": 23.7,
    "經濟財經": 0.0,
-   "國際地緣": -3.0,
-   "社會": 4.4,
-   "生活健康": -6.8,
+   "國際地緣": -2.9,
+   "社會": 4.3,
+   "生活健康": -6.5,
    "娛樂": 0.2,
    "體育": 0.2,
-   "其他": -17.0
+   "其他": -16.8
   },
   "JP": {
-   "政治": -29.1,
+   "政治": -29.4,
    "科技AI": -1.1,
-   "經濟財經": 3.9,
-   "國際地緣": 2.9,
-   "社會": 11.5,
-   "生活健康": 8.1,
+   "經濟財經": 3.8,
+   "國際地緣": 3.2,
+   "社會": 11.7,
+   "生活健康": 8.2,
    "娛樂": 0.0,
    "體育": -0.2,
    "其他": 3.9
   },
   "KR": {
-   "政治": -17.4,
-   "科技AI": -0.6,
-   "經濟財經": 4.1,
+   "政治": -17.9,
+   "科技AI": -0.4,
+   "經濟財經": 4.2,
    "國際地緣": -0.3,
    "社會": 2.8,
-   "生活健康": -5.3,
+   "生活健康": -5.0,
    "娛樂": 0.2,
    "體育": 0.0,
-   "其他": 16.4
+   "其他": 16.5
   },
   "UK": {
-   "政治": -35.1,
-   "科技AI": 40.0,
+   "政治": -35.7,
+   "科技AI": 40.2,
    "經濟財經": 0.7,
-   "國際地緣": -2.8,
+   "國際地緣": -2.7,
    "社會": 10.0,
-   "生活健康": -7.6,
-   "娛樂": 0.8,
+   "生活健康": -7.4,
+   "娛樂": 0.7,
    "體育": -0.4,
-   "其他": -5.7
+   "其他": -5.4
   }
  },
  "tvd": {
-  "US": 28.4,
-  "JP": 30.4,
-  "KR": 23.5,
-  "UK": 51.5
+  "US": 28.3,
+  "JP": 30.8,
+  "KR": 23.6,
+  "UK": 51.6
  },
  "trend_pol": {
   "TW": [
@@ -243,7 +244,8 @@
    50.0,
    70.0,
    50.0,
-   60.0
+   60.0,
+   70.0
   ],
   "US": [
    40.0,
@@ -298,7 +300,8 @@
    30.0,
    40.0,
    60.0,
-   30.0
+   30.0,
+   40.0
   ],
   "JP": [
    10.0,
@@ -353,7 +356,8 @@
    0.0,
    20.0,
    20.0,
-   30.0
+   30.0,
+   20.0
   ],
   "KR": [
    40.0,
@@ -408,7 +412,8 @@
    10.0,
    30.0,
    10.0,
-   30.0
+   30.0,
+   20.0
   ],
   "UK": [
    20.0,
@@ -463,7 +468,8 @@
    10.0,
    10.0,
    20.0,
-   20.0
+   20.0,
+   0.0
   ]
  },
  "trend_tech": {
@@ -520,6 +526,7 @@
    0.0,
    0.0,
    0.0,
+   0.0,
    0.0
   ],
   "US": [
@@ -575,7 +582,8 @@
    10.0,
    10.0,
    30.0,
-   40.0
+   40.0,
+   30.0
   ],
   "JP": [
    10.0,
@@ -623,6 +631,7 @@
    0.0,
    0.0,
    10.0,
+   0.0,
    0.0,
    0.0,
    0.0,
@@ -684,6 +693,7 @@
    10.0,
    10.0,
    0.0,
+   10.0,
    10.0,
    10.0
   ],
@@ -740,7 +750,8 @@
    40.0,
    50.0,
    30.0,
-   40.0
+   40.0,
+   50.0
   ]
  },
  "trend_eco": {
@@ -783,6 +794,7 @@
    0.0,
    0.0,
    10.0,
+   0.0,
    0.0,
    0.0,
    0.0,
@@ -852,6 +864,7 @@
    0.0,
    0.0,
    0.0,
+   0.0,
    0.0
   ],
   "JP": [
@@ -907,6 +920,7 @@
    0.0,
    0.0,
    10.0,
+   0.0,
    0.0
   ],
   "KR": [
@@ -962,7 +976,8 @@
    10.0,
    0.0,
    0.0,
-   0.0
+   0.0,
+   10.0
   ],
   "UK": [
    0.0,
@@ -1017,359 +1032,360 @@
    0.0,
    0.0,
    10.0,
+   0.0,
    0.0
   ]
  },
- "n_rows": 2650,
+ "n_rows": 2700,
  "latest_rows": [
   {
    "country": "TW",
    "rank": 1,
-   "title": "黃仁勳引爆股災！專家揭「市場終將反彈」：有人快坐不住 - Yahoo股市",
-   "source": "Yahoo股市",
-   "cat": "其他"
+   "title": "沈伯洋取消市民之夜 李鴻源疑洋流動員遭看穿：乾脆演政治受虐兒 - UDN",
+   "source": "UDN",
+   "cat": "政治"
   },
   {
    "country": "TW",
    "rank": 2,
-   "title": "徐欣瑩絕食抗議第3天 吳子嘉、羅智強聲援…痛批司法雙標 - UDN",
-   "source": "UDN",
-   "cat": "生活健康"
-  },
-  {
-   "country": "TW",
-   "rank": 3,
-   "title": "蔣萬安車掃亂象多！支持者衝馬路肉身擋車　四叉貓爆：有8公里被放鴿子 - 三立新聞",
+   "title": "超暖！車掃眼尖認出夏莉絲家長　沈伯洋高喊「我會陪你到最後」 - 三立新聞",
    "source": "三立新聞",
    "cat": "政治"
   },
   {
    "country": "TW",
+   "rank": 3,
+   "title": "投票日各地晴朗！這天「全台有雨」週末急凍跌剩12度⭣ - Yahoo新聞",
+   "source": "Yahoo新聞",
+   "cat": "其他"
+  },
+  {
+   "country": "TW",
    "rank": 4,
-   "title": "淑麗氣象／今晚變天！明起雨區擴大 降雨熱區曝 - 東森新聞",
-   "source": "東森新聞",
-   "cat": "生活健康"
+   "title": "新北精神護理之家疑涉凌虐致死「評鑑竟都合格」 衛福部出手 - Yahoo新聞",
+   "source": "Yahoo新聞",
+   "cat": "其他"
   },
   {
    "country": "TW",
    "rank": 5,
-   "title": "賴清德站台童子瑋淚崩片曝！神祕大咖坐輪椅現身 「背後恩情藏催淚彈」 - 三立新聞",
-   "source": "三立新聞",
+   "title": "立院今咨請總統府公布普發2萬元條例 政院最晚這天決定副署 - UDN",
+   "source": "UDN",
    "cat": "政治"
   },
   {
    "country": "TW",
    "rank": 6,
-   "title": "陪李四川造勢遭民眾貼「安心貼紙」！侯友宜秒撕掉引網熱議：像i珍食 - 三立新聞",
-   "source": "三立新聞",
-   "cat": "政治"
+   "title": "投票前夕再發聲！黃珊珊：沒人該含淚吞下不喜歡的選擇 - 自由時報",
+   "source": "自由時報",
+   "cat": "其他"
   },
   {
    "country": "TW",
    "rank": 7,
-   "title": "「開喜婆婆」驚喜現身！扛大聲公街頭催票 力挺沈伯洋、蘇巧慧 - Yahoo新聞",
+   "title": "金門議員選舉賄選一票5000 3樁腳遭羈押禁見 - Yahoo新聞",
    "source": "Yahoo新聞",
    "cat": "政治"
   },
   {
    "country": "TW",
    "rank": 8,
-   "title": "快訊／蔣萬安向沈伯洋道歉！賴士葆脫口批「人渣」　小草還附和 - NOWnews今日新聞",
-   "source": "NOWnews今日新聞",
+   "title": "讚賴清德慧眼識英雄！許信良現身力挺黃世杰與沈伯洋：洋流席卷台灣必勝 - Yahoo新聞",
+   "source": "Yahoo新聞",
    "cat": "政治"
   },
   {
    "country": "TW",
    "rank": 9,
-   "title": "沈伯洋收黃珊珊3本書扯延續政策謝寒冰：不曉得在爽什麼- 政治 - 中時新聞網",
-   "source": "中時新聞網",
+   "title": "（影）吳念真驚喜獻聲 沈伯洋選前公開新影片暗藏女兒「小麻糬」 - 自由娛樂",
+   "source": "自由娛樂",
    "cat": "政治"
   },
   {
    "country": "TW",
    "rank": 10,
-   "title": "親友怒揭！　「牛糞博士夫妻」真面目 - ETtoday新聞雲",
-   "source": "ETtoday新聞雲",
-   "cat": "其他"
-  },
-  {
-   "country": "US",
-   "rank": 1,
-   "title": "Democrats win largest House majority since 1992 after flipping North Carolina seat - BBC",
-   "source": "BBC",
+   "title": "快訊》蔣萬安與韓國瑜合體車掃 婦太興奮跌倒 蔣、韓急下車關心 - 中時新聞網",
+   "source": "中時新聞網",
    "cat": "政治"
   },
   {
    "country": "US",
-   "rank": 2,
-   "title": "COP31 Talks Collapse in Turkey in a Clash Over Fossil Fuels - The New York Times",
-   "source": "The New York Times",
-   "cat": "其他"
-  },
-  {
-   "country": "US",
-   "rank": 3,
-   "title": "U.S. Army plans to invoke emergency provisions to detonate bomb-making chemicals in Iowa - PBS",
-   "source": "PBS",
-   "cat": "其他"
-  },
-  {
-   "country": "US",
-   "rank": 4,
-   "title": "California coast faces extreme flood threat on holiday; water could inundate Bay Area airports - Los Angeles Times",
-   "source": "Los Angeles Times",
-   "cat": "科技AI"
-  },
-  {
-   "country": "US",
-   "rank": 5,
-   "title": "‘Horrific’ and ‘chilling’: Officials condemn ICE arrests at Seattle airport - Al Jazeera",
-   "source": "Al Jazeera",
-   "cat": "科技AI"
-  },
-  {
-   "country": "US",
-   "rank": 6,
-   "title": "Sen. Chris Van Hollen says ‘momentum is in our direction’ in battle for majority leader - NBC News",
+   "rank": 1,
+   "title": "Hundreds of flights canceled on Thanksgiving Day as storms hit and question swirl over Iowa detonation: Morning Rundown - NBC News",
    "source": "NBC News",
    "cat": "科技AI"
   },
   {
    "country": "US",
-   "rank": 7,
-   "title": "With ‘TrumpCare,’ a Progressive Democrat Plays to the President’s Ego - The New York Times",
+   "rank": 2,
+   "title": "Macy’s Thanksgiving Day Parade Postponed Until Saturday - The New York Times",
    "source": "The New York Times",
+   "cat": "其他"
+  },
+  {
+   "country": "US",
+   "rank": 3,
+   "title": "Bay Area weather recap: Flood cleanup underway after waves slam Pacifica - NBC Bay Area",
+   "source": "NBC Bay Area",
+   "cat": "生活健康"
+  },
+  {
+   "country": "US",
+   "rank": 4,
+   "title": "Trump and NATO chief urge Russia to avoid actions that widen Ukraine war - Reuters",
+   "source": "Reuters",
+   "cat": "政治"
+  },
+  {
+   "country": "US",
+   "rank": 5,
+   "title": "Man claimed $1M Massachusetts lottery prize. Days later, ICE arrested him - USA Today",
+   "source": "USA Today",
+   "cat": "科技AI"
+  },
+  {
+   "country": "US",
+   "rank": 6,
+   "title": "Trump's new tariffs would put rates right back where they were before the Supreme Court stepped in - Yahoo Finance",
+   "source": "Yahoo Finance",
+   "cat": "政治"
+  },
+  {
+   "country": "US",
+   "rank": 7,
+   "title": "Trump, FCC illegally sought to punish ABC in free speech case, judge rules - Los Angeles Times",
+   "source": "Los Angeles Times",
    "cat": "政治"
   },
   {
    "country": "US",
    "rank": 8,
-   "title": "American bishops plan for ‘groundswell’ of political action for AI regulation - Politico",
-   "source": "Politico",
-   "cat": "科技AI"
+   "title": "WATCH LIVE: 6abc Dunkin' Thanksgiving Day Parade canceled; holiday celebration shifts to live TV-only event - 6abc Philadelphia",
+   "source": "6abc Philadelphia",
+   "cat": "其他"
   },
   {
    "country": "US",
    "rank": 9,
-   "title": "Here’s what NYC can expect on Thanksgiving as monster storm barrels up coast - New York Post",
-   "source": "New York Post",
-   "cat": "生活健康"
+   "title": "Judge upholds NYC rent freeze, marking win for Mamdani and his affordability agenda - Gothamist",
+   "source": "Gothamist",
+   "cat": "科技AI"
   },
   {
    "country": "US",
    "rank": 10,
-   "title": "US intelligence chief says he trusts Trump’s description of Putin as ‘my friend’ - The Guardian",
-   "source": "The Guardian",
+   "title": "Trump: Iowa Gov.-elect Sand was ‘absolutely no help’ in controlled lead blast - The Hill",
+   "source": "The Hill",
    "cat": "政治"
   },
   {
    "country": "JP",
    "rank": 1,
-   "title": "米民主党が下‌院で258議席 報道 - Yahoo!ニュース",
-   "source": "Yahoo!ニュース",
+   "title": "関芳弘文科相への問責決議案、維新内にも棄権の観測…僅差の攻防の鍵を握る日本保守党と無所属 - 東京新聞",
+   "source": "東京新聞",
    "cat": "其他"
   },
   {
    "country": "JP",
    "rank": 2,
-   "title": "ウクライナ、リビアで露の軍艦攻撃か AP通信報道 - 産経ニュース",
-   "source": "産経ニュース",
-   "cat": "國際地緣"
-  },
-  {
-   "country": "JP",
-   "rank": 3,
-   "title": "プーチン政権の「記念碑」の橋、修復作業は長期化か…ウクライナ攻撃で一部崩落・ロシア軍の補給混乱 - 読売新聞",
-   "source": "読売新聞",
-   "cat": "國際地緣"
-  },
-  {
-   "country": "JP",
-   "rank": 4,
-   "title": "読む政治：高市内閣の評価にも直結？台湾有事答弁 1年で有権者に変化も - 毎日新聞",
+   "title": "「大切なパパを返して」 ロシアで拘束の道新記者、妻が手記 - 毎日新聞",
    "source": "毎日新聞",
-   "cat": "政治"
+   "cat": "國際地緣"
+  },
+  {
+   "country": "JP",
+   "rank": 3,
+   "title": "ウクライナが製油所攻撃強化、ロシアの製油能力半減か…ガソリン供給への影響「ほぼ確実」（読売新聞オンライン） - Yahoo!ニュース",
+   "source": "Yahoo!ニュース",
+   "cat": "國際地緣"
+  },
+  {
+   "country": "JP",
+   "rank": 4,
+   "title": "重要参考人の男 見えてきた足取り 現場の駐輪場は再開 男性刺殺事件 福岡（2026年11月25日掲載）｜FBS NEWS NNN - 日テレNEWS NNN",
+   "source": "日テレNEWS NNN",
+   "cat": "社會"
   },
   {
    "country": "JP",
    "rank": 5,
-   "title": "野党 文科相の「問責」提出の構え - Yahoo!ニュース",
-   "source": "Yahoo!ニュース",
-   "cat": "政治"
+   "title": "青森県など北日本 2027年2月大雪か／民間気象予想 - 東奥日報社",
+   "source": "東奥日報社",
+   "cat": "生活健康"
   },
   {
    "country": "JP",
    "rank": 6,
-   "title": "今日11月23日(月)の天気予報 連休最終日は晴れる所が多い 北日本は次第に天気崩れる - ウェザーニュース",
-   "source": "ウェザーニュース",
-   "cat": "其他"
+   "title": "定数削減、衆院委で採決先送り 「６０日ルール」与党断念：時事ドットコム - 時事ドットコム",
+   "source": "時事ドットコム",
+   "cat": "政治"
   },
   {
    "country": "JP",
    "rank": 7,
-   "title": "【ドキュメント】よみがえる首里城 きょうオープニングセレモニー 「復活の2日間」を現地から随時更新 - 沖縄タイムス社",
-   "source": "沖縄タイムス社",
+   "title": "「失礼すぎ」木原稔官房長官 ICC所長の名前を“4回も”言い間違い…「興味がないのでは？」ネットで非難の声（2ページ目） - 女性自身",
+   "source": "女性自身",
    "cat": "其他"
   },
   {
    "country": "JP",
    "rank": 8,
-   "title": "海外メディアも注目した中国の高市首相への「冷遇」、中国メディアはどう報じて人々はどう反応したのか？（Wedge（ウェッジ）） - Yahoo!ニュース",
-   "source": "Yahoo!ニュース",
+   "title": "＜櫻井よし子氏緊急寄稿＞ 防衛費増へ高市首相は道筋を照らせ 安倍元首相は防衛国債提唱 - 産経ニュース",
+   "source": "産経ニュース",
    "cat": "政治"
   },
   {
    "country": "JP",
    "rank": 9,
-   "title": "けさが寒さの底 東京都心で今季一番の冷え込み 日中は東・西日本で広く行楽日和（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+   "title": "逆走車の77歳男性に“慌てた様子なし” 新たな映像、追い越し車線で「こっち向いている」 4分後に衝突死亡事故 - Yahoo!ニュース",
    "source": "Yahoo!ニュース",
-   "cat": "其他"
+   "cat": "社會"
   },
   {
    "country": "JP",
    "rank": 10,
-   "title": "高松市で乗用車２台が正面衝突、３０歳女性が死亡…０～９歳の子ども含む４人重軽傷 - 読売新聞",
-   "source": "読売新聞",
-   "cat": "社會"
+   "title": "人も時間も足りない 都構想は現実度外視か 内部資料が問う課題 - 毎日新聞",
+   "source": "毎日新聞",
+   "cat": "其他"
   },
   {
    "country": "KR",
    "rank": 1,
-   "title": "정점식, 조희대 탄핵 추진에 “사법부 향한 민주당의 ‘가미카제’ 공격” - 한겨레",
-   "source": "한겨레",
-   "cat": "政治"
-  },
-  {
-   "country": "KR",
-   "rank": 2,
-   "title": "민주, ‘신천지 사태’ 두고 또 공개 충돌…김민석 “단합 해치는 언행 엄중 경고” - 한겨레",
-   "source": "한겨레",
-   "cat": "其他"
-  },
-  {
-   "country": "KR",
-   "rank": 3,
-   "title": "수능 부정행위 적발돼도 수시 합격?…교육부 \"사실 관계 검토 중\" - 조선일보",
-   "source": "조선일보",
-   "cat": "其他"
-  },
-  {
-   "country": "KR",
-   "rank": 4,
-   "title": "마라톤 대회서 또 사망 사고…’김대중마라톤’ 참가한 19세男 숨져 - 연합뉴스TV",
-   "source": "연합뉴스TV",
-   "cat": "社會"
-  },
-  {
-   "country": "KR",
-   "rank": 5,
-   "title": "[오늘날씨] 전국 곳곳 비·눈…강원북부 최대 8cm - 뉴스핌",
-   "source": "뉴스핌",
-   "cat": "生活健康"
-  },
-  {
-   "country": "KR",
-   "rank": 6,
-   "title": "[뉴스분석] 리트·수능까지 뒤흔든 ‘AI 부정행위’…흔들리는 시험 공화국에 남은 질문들 - 경향신문",
-   "source": "경향신문",
-   "cat": "科技AI"
-  },
-  {
-   "country": "KR",
-   "rank": 7,
-   "title": "이 대통령 지지율 37.3% 2주 연속 상승…국힘 42.5%·민주 35.6% - 경향신문",
-   "source": "경향신문",
-   "cat": "政治"
-  },
-  {
-   "country": "KR",
-   "rank": 8,
-   "title": "태안군, 해광호 실종자 가족 1대1 지원…사고 수습 총력 - 뉴스1",
-   "source": "뉴스1",
-   "cat": "社會"
-  },
-  {
-   "country": "KR",
-   "rank": 9,
-   "title": "경기도, 수도권 철도 파업 대비 비상수송 대책 마련‥버스 증편·막차 연장 - MBC 뉴스",
+   "title": "[단독] 현직 판사 \"집단행동 맞는지 걱정‥상당 부분 우리 잘못\" - MBC 뉴스",
    "source": "MBC 뉴스",
    "cat": "其他"
   },
   {
    "country": "KR",
-   "rank": 10,
-   "title": "李대통령, 최교진 사의 수락…靑 \"다음 인선 절차대로 진행\" - 연합뉴스",
-   "source": "연합뉴스",
+   "rank": 2,
+   "title": "한국 보란듯 전술핵 과시한 김정은…접경지 배치 시사도 - 한겨레",
+   "source": "한겨레",
+   "cat": "其他"
+  },
+  {
+   "country": "KR",
+   "rank": 3,
+   "title": "조작기소 특검 후보 이임성·이정훈…법조인 고사 ‘구인난’ - 한겨레",
+   "source": "한겨레",
+   "cat": "其他"
+  },
+  {
+   "country": "KR",
+   "rank": 4,
+   "title": "[속보]경찰, ‘AI 부정행위 자수’ 세무사시험 수석에 구속영장 신청 - 경향신문",
+   "source": "경향신문",
+   "cat": "科技AI"
+  },
+  {
+   "country": "KR",
+   "rank": 5,
+   "title": "중국, 한국인 기술자 간첩 혐의로 3년째 구금, 석방 나선 정부 “대미 공작 등 보도, 사실 아냐” - 경향신문",
+   "source": "경향신문",
    "cat": "政治"
+  },
+  {
+   "country": "KR",
+   "rank": 6,
+   "title": "‘조작 징계’ 두고 국힘 난장판…정점식 “당 꼬라지하고는” - 한겨레",
+   "source": "한겨레",
+   "cat": "其他"
+  },
+  {
+   "country": "KR",
+   "rank": 7,
+   "title": "한은, 기준금리 3.25%로 인상‥내년 성장률 전망치도 4.1%로 상향 조정 - MBC 뉴스",
+   "source": "MBC 뉴스",
+   "cat": "經濟財經"
+  },
+  {
+   "country": "KR",
+   "rank": 8,
+   "title": "[날씨] 포근하고 중부지방 가끔 비..낮 최고 21도 - MBC 뉴스",
+   "source": "MBC 뉴스",
+   "cat": "生活健康"
+  },
+  {
+   "country": "KR",
+   "rank": 9,
+   "title": "노사 협상 결렬에 멈춰 선 열차…용산역서 수백명 탑승 못해 - 한국경제",
+   "source": "한국경제",
+   "cat": "政治"
+  },
+  {
+   "country": "KR",
+   "rank": 10,
+   "title": "인천 남동공단 3층 창가서 주검 1구 발견…불 4시간 만에 진화 - 한겨레",
+   "source": "한겨레",
+   "cat": "其他"
   },
   {
    "country": "UK",
    "rank": 1,
-   "title": "Finance, fossil fuels and the ‘overshoot’: six key takeaways from Cop31 - The Guardian",
-   "source": "The Guardian",
-   "cat": "其他"
-  },
-  {
-   "country": "UK",
-   "rank": 2,
-   "title": "Pip review will call for overhaul rather than scrapping benefit for under-25s - The Guardian",
-   "source": "The Guardian",
+   "title": "Huntingdon train attacker found guilty of all 14 counts of attempted murder - BBC",
+   "source": "BBC",
    "cat": "科技AI"
   },
   {
    "country": "UK",
-   "rank": 3,
-   "title": "Minister condemns Trump’s embrace with ‘butcher’ Putin | ITV News - ITVX",
-   "source": "ITVX",
-   "cat": "政治"
-  },
-  {
-   "country": "UK",
-   "rank": 4,
-   "title": "Nicola Jennings on Farage’s reaction to Burnham’s EU deal – cartoon - The Guardian",
-   "source": "The Guardian",
+   "rank": 2,
+   "title": "UK net migration falls to 77,000, lowest level in three decades, excluding pandemic - Sky News",
+   "source": "Sky News",
    "cat": "其他"
   },
   {
    "country": "UK",
-   "rank": 5,
-   "title": "Democrats win largest House majority since 1992 after flipping North Carolina seat - BBC",
+   "rank": 3,
+   "title": "Mandelson kept lobby firm shares for months as ambassador, despite conflict of interest fears - BBC",
    "source": "BBC",
-   "cat": "政治"
+   "cat": "科技AI"
+  },
+  {
+   "country": "UK",
+   "rank": 4,
+   "title": "Priest taken to hospital before Widdecombe service - BBC",
+   "source": "BBC",
+   "cat": "科技AI"
+  },
+  {
+   "country": "UK",
+   "rank": 5,
+   "title": "New UK-EU treaty has 10-year termination clause - BBC",
+   "source": "BBC",
+   "cat": "其他"
   },
   {
    "country": "UK",
    "rank": 6,
-   "title": "Russian vessel hit by suspected Ukrainian drone at Libya’s Benghazi port - Al Jazeera",
-   "source": "Al Jazeera",
+   "title": "Chief medical officer Gregor Smith resigns on mental health grounds - BBC",
+   "source": "BBC",
    "cat": "科技AI"
   },
   {
    "country": "UK",
    "rank": 7,
-   "title": "Burnham to tell MPs 'landmark' EU deal could make next decade 'much better' - BBC",
+   "title": "UK reservists contacted as 'threat environment' rises, Streeting says - BBC",
    "source": "BBC",
    "cat": "其他"
   },
   {
    "country": "UK",
    "rank": 8,
-   "title": "Manchester concert evacuated after ‘tear gas’ let off in crowd - The Telegraph",
-   "source": "The Telegraph",
-   "cat": "娛樂"
+   "title": "Sobbing husband tells court how he drugged wife to rape her over 20 years - as family watches trial - Sky News",
+   "source": "Sky News",
+   "cat": "社會"
   },
   {
    "country": "UK",
    "rank": 9,
-   "title": "Andy Burnham seeks quick tuition fees deal with the EU - Financial Times",
-   "source": "Financial Times",
-   "cat": "科技AI"
+   "title": "‘Bomb threat’ at Royal Navy headquarters - The Telegraph",
+   "source": "The Telegraph",
+   "cat": "其他"
   },
   {
    "country": "UK",
    "rank": 10,
-   "title": "Man barricades himself in Kirkdale house with dogs after pensioner attacked - Liverpool Echo",
-   "source": "Liverpool Echo",
+   "title": "Burnley MP 'appalled' by child cruelty jail term after baby dies - BBC",
+   "source": "BBC",
    "cat": "科技AI"
   }
  ],
@@ -2985,6 +3001,35 @@
    "科技AI": 4,
    "政治": 2,
    "娛樂": 1
+  },
+  "2026-11-27|TW": {
+   "政治": 7,
+   "其他": 3
+  },
+  "2026-11-27|US": {
+   "科技AI": 3,
+   "其他": 2,
+   "生活健康": 1,
+   "政治": 4
+  },
+  "2026-11-27|JP": {
+   "其他": 3,
+   "國際地緣": 2,
+   "社會": 2,
+   "生活健康": 1,
+   "政治": 2
+  },
+  "2026-11-27|KR": {
+   "其他": 5,
+   "科技AI": 1,
+   "政治": 2,
+   "經濟財經": 1,
+   "生活健康": 1
+  },
+  "2026-11-27|UK": {
+   "科技AI": 5,
+   "其他": 4,
+   "社會": 1
   }
  }
 }
